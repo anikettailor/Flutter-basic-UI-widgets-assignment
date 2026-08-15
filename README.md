@@ -1,16 +1,30 @@
-# basicui
+# Flutter Basic UI Assignment
 
-A new Flutter project.
+A simple Flutter screen built using basic UI widgets — Scaffold, AppBar,
+Container, Column, Row, Text and Icon.
 
-## Getting Started
+## Output
 
-This project is a starting point for a Flutter application.
+<img width="1364" height="725" alt="image" src="https://github.com/user-attachments/assets/cd6a2621-007d-4ced-aa3e-12cf60987e3e" />
 
-A few resources to get you started if this is your first Flutter project:
+## Widgets Used
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Scaffold — basic page structure
+- AppBar — top title bar
+- Container — margin, padding and alignment
+- Column & Row — vertical and horizontal layout
+- Text — styled title text
+- Icon — three star icons
+- SizedBox — spacing between widgets
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Styling Applied
+
+- Colors: red text, yellow icons
+- Padding & margin: 20px on all sides
+- Font: size 20, bold weight
+
+## How to Run
+
+1. Clone the repository
+2. Run `flutter pub get`
+3. Run `flutter run`
